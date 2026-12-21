@@ -2,31 +2,6 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>NovaLabsClan — README Preview</title>
-<style>
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-    background: #ffffff;
-    color: #1f2328;
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 30px 20px;
-    line-height: 1.6;
-  }
-  h2 { border-bottom: 1px solid #d0d7de; padding-bottom: 6px; }
-  table { border-collapse: collapse; width: 100%; }
-  td { border: 1px solid #d0d7de; padding: 12px; border-radius: 6px; }
-  img { max-width: 100%; }
-  pre {
-    background: #f6f8fa;
-    padding: 12px;
-    border-radius: 6px;
-    overflow-x: auto;
-  }
-  .center { text-align: center; }
-</style>
-</head>
-<body>
 
 <!-- ==================== 1. BANNIÈRE BLEUE EN HAUT ==================== -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1931,50:1e90ff,100:00bfff&height=200&section=header&text=NovaLabsClan&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20%E2%80%A2%20Build%20%E2%80%A2%20Innovate%20%E2%80%A2%20Together&descAlignY=60&descSize=20" width="100%" />
