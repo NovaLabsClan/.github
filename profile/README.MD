@@ -1,12 +1,14 @@
 <!-- ==================== BANNIÈRE HAUTE ==================== -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1931,50:1e90ff,100:00bfff&height=200&section=header&text=NovaLabsClan&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20%E2%80%A2%20Build%20%E2%80%A2%20Innovate%20%E2%80%A2%20Together&descAlignY=60&descSize=20" width="100%" />
 
-<h1 align="center">
-  <span style="color:#00bfff;">Collaborate</span> • 
-  <span style="color:#1e90ff;">Innovate</span> • 
-  <span style="color:#6a5acd;">Build the Future</span>
-</h1>
+<!-- ==================== TEXTE ANIMÉ EN DIRECT ==================== -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Collaborate+%E2%80%A2+Innovate+%E2%80%A2+Build+the+Future;Code+%E2%80%A2+Build+%E2%80%A2+Innovate+%E2%80%A2+Together;NovaLabsClan+%E2%80%94+We+build+the+future" alt="Typing SVG" />
+  </a>
+</p>
 
+<!-- ==================== BADGES ==================== -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=NovaLabsClan&label=VISITORS&color=00bfff&style=for-the-badge" />
   <img src="https://img.shields.io/badge/GITHUB-NOVALABSCLAN-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -143,4 +145,3 @@ To join our organization, please follow the instructions in our **Join Request R
 2️⃣ 🍴 Fork a project and submit a Pull Request
 3️⃣ 🐛 Report bugs or suggest features via Issues
 4️⃣ 💬 Join our community for discussions
-5️⃣ 📧 Reach out at novalabsclan@gmail.com
