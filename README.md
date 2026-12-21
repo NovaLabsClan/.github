@@ -40,7 +40,7 @@ Nous sommes un groupe d'amis développeurs, mais nous croyons en la puissance de
 
 - 💬 **Discussions** : Ouvrez une *Issue* ou une *Discussion* sur nos dépôts.
 - 🐛 **Contributions** : Les *Pull Requests* sont les bienvenues sur nos projets publics.
-- 📧 **Contact** : [votre-email@exemple.com]
+- 📧 **Contact** : tchamba.673949481.hilaire@gmail.com
 
 ---
 
