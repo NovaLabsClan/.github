@@ -13,11 +13,6 @@
   </a>
 </p>
 
-<!-- ==================== TON LOGO (optionnel) ==================== -->
-<p class="center">
-  <img src="logo.png" alt="NovaLabsClan Logo" width="350"/>
-</p>
-
 <!-- BADGES -->
 <p class="center">
   <img src="https://komarev.com/ghpvc/?username=NovaLabsClan&label=VISITORS&color=00bfff&style=for-the-badge" />
